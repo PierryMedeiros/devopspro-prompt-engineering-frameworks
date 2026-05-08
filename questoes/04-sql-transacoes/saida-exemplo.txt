@@ -1,0 +1,33 @@
+   mes   |     categoria      | qtd_transacoes | volume_reais
+---------+--------------------+----------------+--------------
+ 2025-10 | credit_adjustment  |            812 |     41250.30
+ 2025-10 | one_time           |          14302 |    892140.55
+ 2025-10 | refund             |            921 |     58430.10
+ 2025-10 | subscription       |          21038 |   1287430.90
+ 2025-11 | credit_adjustment  |            845 |     43011.20
+ 2025-11 | one_time           |          15981 |    971220.45
+ 2025-11 | refund             |            988 |     61020.75
+ 2025-11 | subscription       |          22904 |   1372500.10
+ 2025-12 | credit_adjustment  |            901 |     46720.45
+ 2025-12 | one_time           |          17120 |   1042315.00
+ 2025-12 | refund             |           1031 |     65140.20
+ 2025-12 | subscription       |          24506 |   1462810.85
+ 2026-01 | credit_adjustment  |            923 |     47985.10
+ 2026-01 | one_time           |          18402 |   1102530.30
+ 2026-01 | refund             |           1102 |     69220.00
+ 2026-01 | subscription       |          25988 |   1554420.50
+ 2026-02 | credit_adjustment  |            988 |     50311.75
+ 2026-02 | one_time           |          19612 |   1175820.95
+ 2026-02 | refund             |           1186 |     74510.30
+ 2026-02 | subscription       |          27521 |   1640210.00
+ 2026-03 | credit_adjustment  |           1052 |     53280.60
+ 2026-03 | one_time           |          21034 |   1248330.65
+ 2026-03 | refund             |           1208 |     76210.85
+ 2026-03 | subscription       |          29105 |   1729940.40
+ 2026-04 | credit_adjustment  |            812 |     41420.10
+ 2026-04 | one_time           |          16903 |   1004210.55
+ 2026-04 | refund             |            946 |     58910.20
+ 2026-04 | subscription       |          22980 |   1370240.30
+(28 rows)
+
+-- Números fictícios. O recorte de 2026-04 é parcial (até 2026-04-24).

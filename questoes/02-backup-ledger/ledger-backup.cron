@@ -1,0 +1,5 @@
+# /etc/cron.d/ledger-backup
+# Daily at 02:15 UTC (low-traffic window for the Ledger)
+SHELL=/bin/bash
+PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+15 2 * * * root /usr/local/bin/ledger-backup.sh >> /var/log/ledger-backup.log 2>&1
